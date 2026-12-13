@@ -63,7 +63,7 @@ if st.sidebar.button("🚀 Process Documents"):
                 tmp_paths.append(tmp_file_path)
 
             # Process uploaded documents
-            for status in process_document(tmp_paths):
+            for status in process_documents(tmp_paths):
                 status_placeholder.info(status)
 
             status_placeholder.success(
